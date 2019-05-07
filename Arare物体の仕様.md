@@ -29,4 +29,17 @@
 - 'updown' 上下に動く
   * 'updown-height' 動く高さ
 
+## Sprite
+- 画像を指定する
 
+```
+render: {
+     strokeStyle: '#ffffff',
+     sprite: {
+            texture: './img/box.png'
+     }
+}
+```
+
+## Sensor
+後
